@@ -65,6 +65,16 @@
          border-top:1px solid var(--line);padding-top:10px}
   .legend{font-size:12.5px;color:var(--sub);margin:8px 0 0}
   .legend.hide{display:none}   /* index page: legend only describes day-page chips */
+  .reg-mask{position:fixed;inset:0;background:rgba(15,23,42,.62);display:flex;align-items:center;justify-content:center;padding:20px;z-index:50}
+  .reg-mask[hidden]{display:none}
+  .reg-dlg{position:relative;background:var(--card);border:1px solid var(--line);border-top:4px solid var(--core);border-radius:12px;padding:22px 18px;width:100%;max-width:340px;box-shadow:0 18px 56px rgba(15,23,42,.45);text-align:center}
+  .reg-dlg>b{font-size:16px}
+  .reg-sub{font-size:13px;color:var(--sub);margin:6px 0 14px}
+  .reg-dlg input[type=email]{width:100%;box-sizing:border-box;font-size:16px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;margin-bottom:10px}
+  .reg-dlg input.err{border-color:#dc2626}
+  .reg-dlg .reg-go{width:100%;font-size:15px;padding:10px;border:0;border-radius:8px;background:var(--core);color:#fff;font-weight:700;cursor:pointer}
+  .reg-dlg .reg-x{position:absolute;top:6px;right:10px;border:0;background:none;font-size:22px;color:var(--sub);cursor:pointer;line-height:1;padding:4px}
+  .reg-err{font-size:13px;color:#dc2626;margin-top:8px;min-height:1em}
 </style>
 </head>
 <body>
@@ -77,13 +87,20 @@
   <main id="app"><section class="race"><div class="rhead"><span class="rno">R1</span><span class="rname">紅松鼠讓賽</span><span class="rinfo">18:40｜草地 1650｜第五班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R2</span><span class="rname">水獺讓賽</span><span class="rinfo">19:10｜草地 1200｜第五班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R3</span><span class="rname">高地牛讓賽</span><span class="rinfo">19:40｜草地 1800｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R4</span><span class="rname">獨角獸讓賽</span><span class="rinfo">20:10｜草地 1200｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R5</span><span class="rname">聖安度挑戰碟（讓賽）</span><span class="rinfo">20:40｜草地 1200｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R6</span><span class="rname">紅鹿讓賽</span><span class="rinfo">21:10｜草地 1650｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R7</span><span class="rname">獨角獸讓賽</span><span class="rinfo">21:45｜草地 1200｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R8</span><span class="rname">金鵰讓賽</span><span class="rinfo">22:15｜草地 1650｜第三班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R9</span><span class="rname">野生哈吉斯讓賽</span><span class="rinfo">22:50｜草地 1200｜第三班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section></main>
   <footer>
     <div>只列馬號與馬名，方便對照位置；不構成任何投注建議。</div>
-    <div>更新：<span id="gen">2026-12-05 01:37</span></div>
-    <div id="reg" style="margin-top:12px;font-size:15px">想睇更詳細分析？
-      <input id="regmail" type="email" placeholder="留低電郵" autocomplete="email" style="font-size:14px;padding:4px 8px;border:1px solid var(--line);border-radius:6px;width:180px">
-      <button id="regbtn" style="font-size:14px;padding:4px 10px;border:0;border-radius:6px;background:var(--core);color:#fff;font-weight:700;cursor:pointer">送出</button>
-      <input id="reghp" type="text" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-    </div>
+    <div>更新：<span id="gen">2026-12-05 01:45</span></div>
+    <div id="reg" style="margin-top:12px;font-size:15px"><a href="#" id="reglink" style="color:#0f766e;font-weight:700;text-decoration:none;border-bottom:1px solid #0f766e;padding-bottom:1px">想睇更詳細分析？留低電郵 →</a></div>
   </footer>
+</div>
+<div class="reg-mask" id="regmask" hidden>
+  <div class="reg-dlg" role="dialog" aria-modal="true" aria-label="留低電郵">
+    <button class="reg-x" id="regx" aria-label="關閉">×</button>
+    <b>想睇更詳細分析？</b>
+    <div class="reg-sub">留低電郵，詳細分析會聯絡你</div>
+    <input id="regmail" type="email" inputmode="email" placeholder="留低電郵" autocomplete="email">
+    <button class="reg-go" id="regbtn">送出</button>
+    <div class="reg-err" id="regerr"></div>
+    <input id="reghp" type="text" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px">
+  </div>
 </div>
 <script>
 // 留電郵 → Google Form formResponse (no-cors POST — no redirect, opaque
@@ -91,36 +108,58 @@
 // honeypot, min 2s on page, one submission per browser (localStorage).
 // Real rate-limiting belongs to an owned endpoint if spam ever matters.
 var REG_T0 = Date.now()
-function regDone(msg) {
+function regFooter(msg) {
   document.getElementById('reg').innerHTML =
     '<b style="color:#0f766e">' + msg + '</b>'
+}
+function regOpen() {
+  var m = document.getElementById('regmask')
+  m.hidden = false
+  var mail = document.getElementById('regmail')
+  if (mail) setTimeout(function () { mail.focus() }, 50)
+}
+function regClose() {
+  document.getElementById('regmask').hidden = true
 }
 function regSubmit() {
   var mail = document.getElementById('regmail')
   var btn = document.getElementById('regbtn')
   var hp = document.getElementById('reghp')
+  var err = document.getElementById('regerr')
   if (!mail || hp.value || Date.now() - REG_T0 < 2000) return
   var v = mail.value.trim()
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)) {
-    mail.style.borderColor = '#dc2626'; mail.focus(); return
+    mail.classList.add('err'); err.textContent = '請填正確電郵'; mail.focus(); return
   }
-  btn.disabled = true
+  btn.disabled = true; btn.textContent = '送出中…'; err.textContent = ''
   fetch('https://docs.google.com/forms/d/e/1FAIpQLSfD3O9Bldmf5EqE0pizPfCRaQGeQjmiEnPA1GkkeegU1x8ixw/formResponse', {
     method: 'POST', mode: 'no-cors',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: 'entry.767641030=' + encodeURIComponent(v),
   }).finally(function () {
     try { localStorage.setItem('lite-reg', '1') } catch (e) { }
-    regDone('已收到，多謝！')
+    document.querySelector('.reg-dlg').innerHTML =
+      '<b style="color:#0f766e;font-size:17px">已收到，多謝！</b>' +
+      '<div class="reg-sub">詳細分析會電郵聯絡你</div>' +
+      '<button class="reg-go" onclick="regClose()">關閉</button>'
+    regFooter('已登記，多謝！')
   })
 }
-if (document.getElementById('regbtn')) {
-  document.getElementById('regbtn').onclick = regSubmit
-  document.getElementById('regmail').onkeydown = function (e) {
-    if (e.key === 'Enter') regSubmit()
+if (document.getElementById('reglink')) {
+  document.getElementById('reglink').onclick = function (e) {
+    e.preventDefault(); regOpen()
   }
+  document.getElementById('regx').onclick = regClose
+  document.getElementById('regmask').onclick = function (e) {
+    if (e.target === this) regClose()
+  }
+  document.onkeydown = function (e) {
+    if (e.key === 'Escape') regClose()
+    if (e.key === 'Enter' && e.target.id === 'regmail') regSubmit()
+  }
+  document.getElementById('regbtn').onclick = regSubmit
   try {
-    if (localStorage.getItem('lite-reg')) regDone('已登記，多謝！')
+    if (localStorage.getItem('lite-reg')) regFooter('已登記，多謝！')
   } catch (e) { }
 }
 </script>
