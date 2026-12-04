@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<title>2026-11-25 跑馬地 · 觸角圖 精簡版</title>
+<style>
+  :root{
+    --bg:#f6f7f9; --card:#ffffff; --ink:#111827; --sub:#6b7280; --line:#e5e7eb;
+    --core:#0f766e; --corebg:#ecfdf5; --two:#7c3aed; --twobg:#f5f3ff; --wait:#9ca3af;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0b1220; --card:#111a2b; --ink:#e8eefc; --sub:#94a3b8; --line:#233049;
+           --core:#34d399; --corebg:#0d2b23; --two:#a78bfa; --twobg:#1e1a3a; --wait:#64748b; }
+  }
+  *{box-sizing:border-box;-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--bg);color:var(--ink);
+       font:16px/1.5 -apple-system,BlinkMacSystemFont,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif}
+  .wrap{max-width:560px;margin:0 auto;padding:10px 12px 28px}
+  header{position:sticky;top:0;z-index:5;background:var(--bg);padding:10px 0 8px;
+         border-bottom:1px solid var(--line)}
+  h1{font-size:22px;margin:0 0 2px;letter-spacing:.5px}
+  .meta{font-size:13px;color:var(--sub)}
+  .race{background:var(--card);border:1px solid var(--line);border-radius:14px;
+        padding:12px 12px 14px;margin:12px 0;box-shadow:0 1px 2px rgba(0,0,0,.04)}
+  .rhead{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+  .rno{font-size:20px;font-weight:800;letter-spacing:.5px}
+  .rname{font-size:16px;font-weight:700}
+  .rinfo{font-size:12.5px;color:var(--sub)}
+  .line{display:flex;align-items:flex-start;gap:8px;padding:7px 0}
+  .line + .line{border-top:1px dashed var(--line)}
+  .tag{flex:0 0 auto;min-width:56px;text-align:center;font-size:12.5px;font-weight:700;
+       padding:5px 8px;border-radius:9px;white-space:nowrap}
+  .tag.core{color:var(--core);background:var(--corebg);border:1px solid var(--core)}
+  .tag.two{color:var(--two);background:var(--twobg);border:1px solid var(--two)}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;flex:1 1 auto}
+  .chip{display:inline-flex;align-items:center;gap:7px;padding:6px 10px 6px 6px;
+        border:1px solid var(--line);border-radius:999px;background:var(--bg)}
+  .no{display:inline-flex;align-items:center;justify-content:center;min-width:26px;height:26px;
+      padding:0 5px;border-radius:999px;background:#1f2937;color:#fff;font-weight:800;font-size:14px}
+  .nm{font-size:16.5px;font-weight:700;letter-spacing:.2px}
+  .sq{font-size:11.5px;font-weight:800;color:#b45309;background:#fffbeb;
+      border:1px solid #f59e0b;border-radius:6px;padding:1px 5px;white-space:nowrap}
+  @media (prefers-color-scheme: dark){
+    .sq{color:#fcd34d;background:#3a2a08;border-color:#b45309}
+  }
+  .wait{color:var(--wait);font-size:14px;padding:6px 0}
+  /* meetings index — 揀日期 rows (SPA DatesView + build_static share this) */
+  .dlist{margin:2px -2px 0;overflow-y:auto;overscroll-behavior:contain;
+         /* viewport minus header+card+footer — footer stays on screen, mobile included */
+         max-height:clamp(220px, calc(100dvh - 330px), 640px);
+         -webkit-mask-image:linear-gradient(#000 92%,transparent);
+         mask-image:linear-gradient(#000 92%,transparent)}
+  .drow{display:flex;align-items:baseline;gap:8px;padding:10px 4px;
+        border-bottom:1px dashed var(--line);color:inherit;text-decoration:none}
+  .drow:last-child{border-bottom:0}
+  .drow:hover .ddate{color:var(--core)}
+  .ddate{font-size:19px;font-weight:800;letter-spacing:.3px}
+  .ddow{font-size:13px;color:var(--sub)}
+  .dvenue{font-size:14px;font-weight:700;color:var(--core)}
+  .drace{margin-left:auto;font-size:13px;color:var(--sub)}
+  .darr{font-size:18px;color:var(--sub);line-height:1}
+  footer{margin-top:18px;font-size:12px;color:var(--sub);line-height:1.6;
+         border-top:1px solid var(--line);padding-top:10px}
+  .legend{font-size:12.5px;color:var(--sub);margin:8px 0 0}
+  .legend.hide{display:none}   /* index page: legend only describes day-page chips */
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>觸角圖 · 精簡版</h1>
+    <div class="meta" id="meta">2026-11-25（三） 跑馬地 · 9 場 · 每晚更新</div>
+    <div class="legend">上行＝核心 5｜下行＝(2)｜<span style="color:#b45309;font-weight:700">縮1-3</span>＝測試縮程強弱（-1＝今場）</div>
+  </header>
+  <main id="app"><section class="race"><div class="rhead"><span class="rno">R1</span><span class="rname">紅松鼠讓賽</span><span class="rinfo">18:40｜草地 1650｜第五班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R2</span><span class="rname">水獺讓賽</span><span class="rinfo">19:10｜草地 1200｜第五班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R3</span><span class="rname">高地牛讓賽</span><span class="rinfo">19:40｜草地 1800｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R4</span><span class="rname">獨角獸讓賽</span><span class="rinfo">20:10｜草地 1200｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R5</span><span class="rname">聖安度挑戰碟（讓賽）</span><span class="rinfo">20:40｜草地 1200｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R6</span><span class="rname">紅鹿讓賽</span><span class="rinfo">21:10｜草地 1650｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R7</span><span class="rname">獨角獸讓賽</span><span class="rinfo">21:45｜草地 1200｜第四班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R8</span><span class="rname">金鵰讓賽</span><span class="rinfo">22:15｜草地 1650｜第三班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section><section class="race"><div class="rhead"><span class="rno">R9</span><span class="rname">野生哈吉斯讓賽</span><span class="rinfo">22:50｜草地 1200｜第三班</span></div><div class="line"><span class="tag core">核心 5</span><div class="wait">待填</div></div><div class="line"><span class="tag two">(2)</span><div class="wait">待填</div></div></section></main>
+  <footer>
+    <div>只列馬號與馬名，方便對照位置；不構成任何投注建議。</div>
+    <div>更新：<span id="gen">2026-11-24 21:00</span></div>
+    <div style="margin-top:12px;font-size:15px"><a href="https://docs.google.com/forms/d/e/1FAIpQLSfD3O9Bldmf5EqE0pizPfCRaQGeQjmiEnPA1GkkeegU1x8ixw/viewform" target="_blank" rel="noopener" style="color:#0f766e;font-weight:700;text-decoration:none;border-bottom:1px solid #0f766e;padding-bottom:1px">想睇更詳細分析？留低電郵 →</a></div>
+  </footer>
+</div>
+</body>
+</html>
